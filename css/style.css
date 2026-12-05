@@ -12,3 +12,16 @@ body {
     background-color: #245A81;
     color: #FAF9F6;
 }
+
+.footer-color {
+    background-color: #F2EADF;
+}
+
+html.dark {
+    background-color: #FAF9F6;
+    filter: invert(1);
+}
+
+html.dark img {
+    filter: invert(1);
+}

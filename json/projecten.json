@@ -1,43 +1,43 @@
 [
     {
-        "titel":"Webwizz",
+        "titel":"Webwiz",
         "samenvatting":"Een bekabelingsplan voor een kantoor met 24 werkplekken, uitgewerkt in Cisco Packet Tracer.",
-        "afbeelding":"assets/images/webwizz.png",
-        "alt":"Plattegrond van het Webwizz-kantoor met netwerkapparaten en kabelroutes.",
-        "link":"project-webwizz.html"
+        "afbeelding":"assets/images/webwiz.webp",
+        "alt":"Plattegrond van het Webwiz-kantoor met netwerkapparaten en kabelroutes.",
+        "link":"project-webwiz.html"
     },
     {
         "titel":"Project 2",
         "samenvatting":"De nieuwste projecten komen weldra online",
-        "afbeelding":"assets/images/placeholder.png",
+        "afbeelding":"assets/images/placeholder.webp",
         "alt":"",
         "link":"project-2.html"
     },
     {
         "titel":"Project 3",
         "samenvatting":"De nieuwste projecten komen weldra online",
-        "afbeelding":"assets/images/placeholder.png",
+        "afbeelding":"assets/images/placeholder.webp",
         "alt":"",
         "link":"project-3.html"
     },
 {
         "titel":"Project 4",
         "samenvatting":"De nieuwste projecten komen weldra online",
-        "afbeelding":"assets/images/placeholder.png",
+        "afbeelding":"assets/images/placeholder.webp",
         "alt":"",
         "link":"project-4.html"
     },
     {
         "titel":"Project 5",
         "samenvatting":"De nieuwste projecten komen weldra online",
-        "afbeelding":"assets/images/placeholder.png",
+        "afbeelding":"assets/images/placeholder.webp",
         "alt":"",
         "link":"project-5.html"
     },
     {
         "titel":"Project 6",
         "samenvatting":"De nieuwste projecten komen weldra online",
-        "afbeelding":"assets/images/placeholder.png",
+        "afbeelding":"assets/images/placeholder.webp",
         "alt":"",
         "link":"project-6.html"
     }

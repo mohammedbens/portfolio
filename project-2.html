@@ -10,6 +10,8 @@
     <link rel="stylesheet" href="css/style.css">
     <link rel="icon" href="assets/images/logo.png">
     <script defer src="js/menu.js"></script>
+    <script defer src="js/script.js"></script>
+    <script defer src="js/dark-mode.js"></script>
 </head>
 <body>
     <a href="#inhoud"
@@ -19,17 +21,19 @@
     <div class="max-w-6xl mx-auto px-6">
         <header class="border-b border-gray-200 py-4 flex justify-between items-center flex-wrap">
             <div>
-                <a class="block focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
-                    href="index.html">
-                    <img class="w-20" src="assets/images/logo.png" width="320" height="130" alt="logo">
+                <a class="block focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700" href="index.html">
+                    <img class="w-20" src="assets/images/logo.webp" width="160" height="63" alt="logo">
                 </a>
             </div>
+            <button type="button" id="modus-knop" class="rounded-lg bg-gray-200 px-3 py-1 text-sm text-gray-900 hover:bg-gray-300
+                    focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+                Donkere modus
+            </button>
             <input class="peer sr-only md:hidden" type="checkbox" id="menu-knop">
             <label for="menu-knop"
                 class="md:hidden px-3 py-2 peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-blue-700">
-                <svg class="size-6" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
-                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                    aria-hidden="true">
+                <svg class="size-6" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <path d="M4 5h16" />
                     <path d="M4 12h16" />
                     <path d="M4 19h16" />
@@ -49,11 +53,11 @@
                             class="absolute right-0 top-full z-10 hidden min-w-56 rounded-lg border border-gray-300 bg-white p-2 shadow group-hover:block group-focus-within:block ">
                             <li>
                                 <a class="block rounded px-3 py-2 hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
-                                    href="project-webwizz.html">Webwizz</a>
+                                    href="project-webwiz.html">Webwiz</a>
                             </li>
                             <li>
                                 <a class="highlight underline block rounded px-3 py-2 hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
-                                   aria-current="page" href="project-2.html">Project 2</a>
+                                    aria-current="page" href="project-2.html">Project 2</a>
                             </li>
                             <li>
                                 <a class="block rounded px-3 py-2 hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
@@ -85,9 +89,8 @@
                 <div>
                     <a class="text-sm inline-flex items-center gap-2 highlight hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
                         href="portfolio.html">
-                        <svg class="size-5" xmlns="http://www.w3.org/2000/svg" width="24" height="24"
-                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <svg class="size-5" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                             <path d="m12 19-7-7 7-7"></path>
                             <path d="M19 12H5"></path>
                         </svg>
@@ -101,8 +104,7 @@
                         opleiding.</p>
                 </section>
                 <figure>
-                    <img class="aspect-video w-full object-cover rounded-lg" src="assets/images/placeholder.png" width="1200"
-                        height="800" alt="">
+                    <img class="aspect-video w-full object-cover rounded-lg" src="assets/images/placeholder.webp" width="1200" height="800" alt="">
                     <figcaption class="mt-2 text-sm text-gray-600">Hier volgt later een beeld van de opdracht.
                     </figcaption>
                 </figure>
@@ -119,7 +121,7 @@
                     <p class="leading-relaxed text-gray-600">Hier toon ik later het resultaat van de opdracht.</p>
                 </section>
                 <section>
-                    <h2 class="font-semibold text-2xl tracking-tight mb-4">Wat ik leerde</h2>
+                    <h2 class="font-semibold text-2xl tracking-tight mb-4">Lessons learned</h2>
                     <p class="leading-relaxed text-gray-600">Hier beschrijf ik later wat ik heb geleerd en wat ik anders
                         zou aanpakken.</p>
                 </section>
@@ -128,17 +130,17 @@
                 <div class="border-t border-gray-300 pt-4">
                     <h2 class="font-semibold text-lg mb-4">Projectgegevens</h2>
                     <ul class="flex flex-col gap-4 text-gray-600">
-                        <li><span class="font-semibold">Vak:</span><br>Nog toe te voegen</li>
-                        <li><span class="font-semibold">Tools:</span><br>Nog toe te voegen</li>
-                        <li><span class="font-semibold">Status:</span><br>Volgt later</li>
-                        <li><span class="font-semibold">Focus:</span><br>Nog toe te voegen</li>
+                        <li><span class="font-semibold">vak</span><br>nog toe te voegen</li>
+                        <li><span class="font-semibold">tools</span><br>nog toe te voegen</li>
+                        <li><span class="font-semibold">status</span><br>volgt later</li>
+                        <li><span class="font-semibold">focus</span><br>nog toe te voegen</li>
                     </ul>
                 </div>
             </aside>
         </div>
         <footer
-            class="border-t border-gray-200 text-sm py-6 flex flex-col sm:flex-row justify-between items-center gap-2">
-            <p>&copy;&nbsp;Mohammed B.</p>
+            class="w-full sticky bottom-0 footer-color px-2 border-t border-gray-200 text-xs py-2 flex flex-col sm:flex-row justify-between items-center gap-2">
+            <p>&copy; <span data-jaar>2026</span> Mohammed B.</p>
             <p>
                 <a class="highlight underline font-semibold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
                     href="contact.html">Contact</a>
@@ -146,5 +148,4 @@
         </footer>
     </div>
 </body>
-
 </html>
