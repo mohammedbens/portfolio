@@ -4,7 +4,7 @@ const knop = document.getElementById("modus-knop");
 function zetModus(donker) {
     html.classList.toggle("dark", donker);
     if (knop) {
-        knop.textContent = donker ? "Lichte modus" : "Donkere modus";
+        knop.textContent = donker ? "\u2600" : "\u263E";
     }
 }
 
